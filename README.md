@@ -1,4 +1,4 @@
-# NF1.A2. Activitats Seguretat a l'entorn físic
+# NF1.AA2. Activitats Seguretat a l'entorn físic
 
 ## Presentació de l'activitat
 
