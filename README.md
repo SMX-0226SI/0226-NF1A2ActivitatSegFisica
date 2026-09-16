@@ -45,6 +45,10 @@ Ubicació i protecció física dels equips i servidors.
 - Organització del treball.
 - Responsabilitat.
 
+## Semàfor ús de la IA
+
+🔴 Aquesta activitat s'ha de realitzar sense suport de la IA.
+
 ## Enunciat de l'activitat
 
 ### Activitat 1: Anàlisi seguretat física datacenter
